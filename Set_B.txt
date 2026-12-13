@@ -1,0 +1,47 @@
+                    Sample Institute of Technology                    
+                       End Semester Examination                       
+
+Subject: Database Management Systems (CS301)              Set: B
+Time: 120 minutes                                 Max Marks: 50
+----------------------------------------------------------------------
+General instructions: All sections are compulsory. Write neat, labelled answers.
+----------------------------------------------------------------------
+
+SECTION A - Short Answer  (5 x 2 = 10 marks)
+Answer in 2 to 3 lines.
+
+Q1. What is data independence?  [2]
+
+Q2. Differentiate between DELETE and TRUNCATE.  [2]
+
+Q3. Define First Normal Form (1NF).  [2]
+
+Q4. State the difference between 3NF and BCNF.  [2]
+
+Q5. Differentiate between a shared lock and an exclusive lock.  [2]
+
+
+SECTION B - Medium Answer  (4 x 5 = 20 marks)
+Answer in about one page.
+
+Q6. Explain any five advantages of a DBMS over a file processing system.  [5]
+
+Q7. Explain aggregate functions and the GROUP BY clause with examples.  [5]
+
+Q8. Given R(A, B, C, D) with functional dependencies A->B, B->C and C->D, find the candidate key and decompose R into 3NF.  [5]
+
+Q9. Explain the two-phase locking protocol and its variants.  [5]
+
+
+SECTION C - Long Answer  (2 x 10 = 20 marks)
+Answer in detail with diagrams or examples where needed.
+
+Q10. Explain the components of the DBMS architecture with a neat diagram.  [10]
+
+Q11. Consider Student(id, name), Course(cid, title) and Enrollment(id, cid, grade). Write SQL queries to find (a) students enrolled in no course, (b) the number of students per course, (c) the topper of each course, (d) courses with more than 10 students, (e) students with grade 'A' in at least two courses.  [10]
+
+----------------------------------------------------------------------
+BLUEPRINT (for the examiner)
+Units: Unit 1: 3, Unit 2: 3, Unit 3: 3, Unit 4: 2
+Difficulty: easy: 3, medium: 6, hard: 2
+Bloom levels: Apply: 3, Remember: 2, Understand: 6

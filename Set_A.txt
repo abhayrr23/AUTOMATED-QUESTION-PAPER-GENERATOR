@@ -1,0 +1,47 @@
+                    Sample Institute of Technology                    
+                       End Semester Examination                       
+
+Subject: Database Management Systems (CS301)              Set: A
+Time: 120 minutes                                 Max Marks: 50
+----------------------------------------------------------------------
+General instructions: All sections are compulsory. Write neat, labelled answers.
+----------------------------------------------------------------------
+
+SECTION A - Short Answer  (5 x 2 = 10 marks)
+Answer in 2 to 3 lines.
+
+Q1. Differentiate between a weak entity and a strong entity.  [2]
+
+Q2. What is a foreign key?  [2]
+
+Q3. What is a functional dependency?  [2]
+
+Q4. What is a partial dependency?  [2]
+
+Q5. What is a transaction?  [2]
+
+
+SECTION B - Medium Answer  (4 x 5 = 20 marks)
+Answer in about one page.
+
+Q6. Explain the types of attributes in an ER model with examples.  [5]
+
+Q7. Consider Employee(id, name, dept, salary). Write SQL queries to find (a) the second highest salary, (b) the department-wise average salary, (c) employees earning above the overall average.  [5]
+
+Q8. Explain candidate key and super key with examples.  [5]
+
+Q9. Explain the lost update, dirty read and unrepeatable read problems of concurrent execution.  [5]
+
+
+SECTION C - Long Answer  (2 x 10 = 20 marks)
+Answer in detail with diagrams or examples where needed.
+
+Q10. Explain relational algebra operations (select, project, union, difference, join) with examples.  [10]
+
+Q11. Explain deadlock prevention, detection and recovery with a wait-for graph.  [10]
+
+----------------------------------------------------------------------
+BLUEPRINT (for the examiner)
+Units: Unit 1: 2, Unit 2: 3, Unit 3: 3, Unit 4: 3
+Difficulty: easy: 4, medium: 6, hard: 1
+Bloom levels: Analyze: 1, Apply: 1, Remember: 3, Understand: 6

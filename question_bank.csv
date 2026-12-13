@@ -1,0 +1,37 @@
+id,unit,question,marks,difficulty,bloom
+Q001,1,Define a DBMS.,2,easy,Remember
+Q002,1,What is data independence?,2,easy,Remember
+Q003,1,Differentiate between a weak entity and a strong entity.,2,medium,Understand
+Q004,1,What is a primary key? Give an example.,2,easy,Remember
+Q005,1,Explain the three-schema architecture of a DBMS.,5,medium,Understand
+Q006,1,Explain any five advantages of a DBMS over a file processing system.,5,easy,Understand
+Q007,1,Explain the types of attributes in an ER model with examples.,5,medium,Understand
+Q008,1,"Draw an ER diagram for a university database with students, courses and instructors, and explain the cardinalities.",10,hard,Create
+Q009,1,Explain the components of the DBMS architecture with a neat diagram.,10,medium,Understand
+Q010,2,What is a foreign key?,2,easy,Remember
+Q011,2,Differentiate between DELETE and TRUNCATE.,2,medium,Understand
+Q012,2,What is a view in SQL?,2,easy,Remember
+Q013,2,Write the SQL syntax to create a table with a primary key.,2,easy,Apply
+Q014,2,Explain the different types of SQL joins with examples.,5,medium,Understand
+Q015,2,Explain aggregate functions and the GROUP BY clause with examples.,5,medium,Apply
+Q016,2,"Consider Employee(id, name, dept, salary). Write SQL queries to find (a) the second highest salary, (b) the department-wise average salary, (c) employees earning above the overall average.",5,hard,Apply
+Q017,2,"Explain relational algebra operations (select, project, union, difference, join) with examples.",10,medium,Understand
+Q018,2,"Consider Student(id, name), Course(cid, title) and Enrollment(id, cid, grade). Write SQL queries to find (a) students enrolled in no course, (b) the number of students per course, (c) the topper of each course, (d) courses with more than 10 students, (e) students with grade 'A' in at least two courses.",10,hard,Apply
+Q019,3,What is a functional dependency?,2,easy,Remember
+Q020,3,Define First Normal Form (1NF).,2,easy,Remember
+Q021,3,What is a partial dependency?,2,medium,Understand
+Q022,3,State the difference between 3NF and BCNF.,2,medium,Understand
+Q023,3,"Explain insertion, deletion and update anomalies with examples.",5,medium,Understand
+Q024,3,Explain candidate key and super key with examples.,5,easy,Understand
+Q025,3,"Given R(A, B, C, D) with functional dependencies A->B, B->C and C->D, find the candidate key and decompose R into 3NF.",5,hard,Apply
+Q026,3,"Explain 1NF, 2NF, 3NF and BCNF by normalising one table step by step.",10,medium,Apply
+Q027,3,"Explain Armstrong's axioms. For R(A, B, C, D, E) with FDs A->B, BC->E and ED->A, compute all candidate keys.",10,hard,Analyze
+Q028,4,What is a transaction?,2,easy,Remember
+Q029,4,State the ACID properties.,2,easy,Remember
+Q030,4,What is a deadlock?,2,easy,Remember
+Q031,4,Differentiate between a shared lock and an exclusive lock.,2,medium,Understand
+Q032,4,Explain the states of a transaction with a state diagram.,5,medium,Understand
+Q033,4,Explain the two-phase locking protocol and its variants.,5,medium,Understand
+Q034,4,"Explain the lost update, dirty read and unrepeatable read problems of concurrent execution.",5,medium,Analyze
+Q035,4,Explain conflict serializability and test the schedule R1(A) W1(A) R2(A) W2(A) R1(B) W1(B) using a precedence graph.,10,hard,Analyze
+Q036,4,"Explain deadlock prevention, detection and recovery with a wait-for graph.",10,medium,Understand

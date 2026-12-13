@@ -1,0 +1,18 @@
+{
+  "institution": "Sample Institute of Technology",
+  "exam": "End Semester Examination",
+  "subject": "Database Management Systems",
+  "subject_code": "CS301",
+  "duration_minutes": 120,
+  "total_marks": 50,
+  "instructions": "All sections are compulsory. Write neat, labelled answers.",
+  "difficulty_mix": {"easy": 0.3, "medium": 0.5, "hard": 0.2},
+  "sections": [
+    {"name": "Section A", "title": "Short Answer", "count": 5, "marks_each": 2,
+     "instructions": "Answer in 2 to 3 lines."},
+    {"name": "Section B", "title": "Medium Answer", "count": 4, "marks_each": 5,
+     "instructions": "Answer in about one page."},
+    {"name": "Section C", "title": "Long Answer", "count": 2, "marks_each": 10,
+     "instructions": "Answer in detail with diagrams or examples where needed."}
+  ]
+}
